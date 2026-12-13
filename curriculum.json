@@ -1,0 +1,33 @@
+{
+  "fsy": {
+    "2026-12": {
+      "title": "Jesus Christ Brings Joy",
+      "lessons": [
+        "Study the chapter from the FSY guide",
+        "Learn more about trusting Jesus Christ",
+        "Learn more about hope",
+        "Becoming a covenant son of God"
+      ]
+    },
+    "2027-01": {
+      "title": "God’s Plan Is for You",
+      "lessons": [
+        "Study the chapter from the FSY guide",
+        "Learn more about the plan of salvation",
+        "Learn more about your relationship with God",
+        "Becoming a covenant son of God"
+      ]
+    }
+  },
+  "themes": {
+    "2026": {
+      "title": "Walk with Me",
+      "reference": "Moses 6:34"
+    },
+    "2027": {
+      "title": "Rejoice in Christ",
+      "reference": "Philippians 4:4"
+    }
+  },
+  "updated": null
+}
